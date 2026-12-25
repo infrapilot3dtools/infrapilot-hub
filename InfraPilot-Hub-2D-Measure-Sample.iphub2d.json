@@ -1,0 +1,84 @@
+{
+  "schema": "infrapilot-hub-2d",
+  "version": 1,
+  "name": "معاينة الالتقاط والقياس",
+  "units": "m",
+  "layers": [
+    {
+      "id": "base",
+      "name": "الرسم الرئيسي",
+      "visible": true,
+      "color": "#62b8ff"
+    },
+    {
+      "id": "hidden",
+      "name": "طبقة مخفية",
+      "visible": false,
+      "color": "#ff8393"
+    }
+  ],
+  "entities": [
+    {
+      "id": "line-a",
+      "layer": "base",
+      "type": "line",
+      "a": {
+        "x": -5,
+        "y": -4
+      },
+      "b": {
+        "x": 5,
+        "y": -4
+      }
+    },
+    {
+      "id": "rect",
+      "layer": "base",
+      "type": "polyline",
+      "vertices": [
+        {
+          "x": -4,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 3
+        },
+        {
+          "x": -4,
+          "y": 3
+        }
+      ],
+      "closed": true
+    },
+    {
+      "id": "arc",
+      "layer": "base",
+      "type": "arc",
+      "center": {
+        "x": 4,
+        "y": 1
+      },
+      "radius": 2,
+      "start": 0,
+      "delta": 3.141592653589793
+    },
+    {
+      "id": "hidden-test",
+      "layer": "hidden",
+      "type": "line",
+      "a": {
+        "x": 0,
+        "y": -2
+      },
+      "b": {
+        "x": 0,
+        "y": -1
+      }
+    }
+  ]
+}
