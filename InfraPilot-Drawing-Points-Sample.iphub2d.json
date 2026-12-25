@@ -1,0 +1,11 @@
+{
+  "schema":"infrapilot-hub-2d","version":1,"name":"نقاط الإحداثيات التجريبية","units":"m",
+  "layers":[{"id":"base","name":"مسار العمل","color":"#62b8ff","visible":true},{"id":"extra","name":"علامات مرجعية","color":"#55c9a2","visible":true},{"id":"hidden","name":"طبقة مخفية","color":"#f5a955","visible":false}],
+  "entities":[
+    {"id":"axis","layer":"base","type":"line","a":{"x":-6.25,"y":-2.5},"b":{"x":5.125,"y":-2.5}},
+    {"id":"hidden-line","layer":"hidden","type":"line","a":{"x":0,"y":0},"b":{"x":-10,"y":4}},
+    {"id":"outline","layer":"base","type":"polyline","closed":true,"vertices":[{"x":-6.25,"y":0},{"x":-3.125,"y":4},{"x":1.5,"y":4},{"x":1.5,"y":0}]},
+    {"id":"marker","layer":"extra","type":"circle","center":{"x":4.25,"y":2.25},"radius":0.85},
+    {"id":"turn","layer":"extra","type":"arc","center":{"x":9,"y":0.5},"radius":2,"start":0,"delta":1.5707963267948966}
+  ]
+}
