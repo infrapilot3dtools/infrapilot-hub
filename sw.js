@@ -1,7 +1,7 @@
 'use strict';
 const here=new URL(self.registration.scope);
 const cachePrefix=`infrapilot-hub:${here.pathname}:`;
-const name=`${cachePrefix}e8a487e4e15b98`;
+const name=`${cachePrefix}dd9c59b43708d7`;
 const resolve=p=>new URL(p,here).href;
 const files=['./','index.html','app.js','viewer.js','InfraPilot-STL-Box-Sample.stl','InfraPilot-Local-XY-Sample.csv','ocr.js','batch.js','batch-worker.js','quantity.js','rfi.js','layer-review.js','ref-compare.js','clash-summary.js','bim-names.js','InfraPilot-BIM-Names-Sample.csv','InfraPilot-Clash-Log-Sample.csv','InfraPilot-References-Current.csv','InfraPilot-References-Baseline.csv','icon-192.png','icon-512.png','manifest.webmanifest'].map(resolve);
 const allow=new Set(files);
