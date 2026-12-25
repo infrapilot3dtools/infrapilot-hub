@@ -623,7 +623,7 @@ Unmodified traineddata, gzip -n -9 packaged locally. Worker and core are unmodif
 /** @license zlib.js 2012 - imaya [ https://github.com/imaya/zlib.js ] The MIT License */
 
 
-## Unicode 17.0.0 UCD CaseFolding data used by the layer name review
+## Unicode 17.0.0 UCD CaseFolding data used by the layer name and BIM filename reviews
 https://www.unicode.org/Public/17.0.0/ucd/CaseFolding.txt
 
 UNICODE LICENSE V3

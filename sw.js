@@ -1,9 +1,9 @@
 'use strict';
 const here=new URL(self.registration.scope);
 const cachePrefix=`infrapilot-hub:${here.pathname}:`;
-const name=`${cachePrefix}ba4da2c57b0b39`;
+const name=`${cachePrefix}9616d21cf54e15`;
 const resolve=p=>new URL(p,here).href;
-const files=['./','index.html','app.js','viewer.js','ocr.js','batch.js','batch-worker.js','quantity.js','rfi.js','layer-review.js','ref-compare.js','clash-summary.js','InfraPilot-Clash-Log-Sample.csv','InfraPilot-References-Current.csv','InfraPilot-References-Baseline.csv','icon-192.png','icon-512.png','manifest.webmanifest'].map(resolve);
+const files=['./','index.html','app.js','viewer.js','ocr.js','batch.js','batch-worker.js','quantity.js','rfi.js','layer-review.js','ref-compare.js','clash-summary.js','bim-names.js','InfraPilot-BIM-Names-Sample.csv','InfraPilot-Clash-Log-Sample.csv','InfraPilot-References-Current.csv','InfraPilot-References-Baseline.csv','icon-192.png','icon-512.png','manifest.webmanifest'].map(resolve);
 const allow=new Set(files);
 const ocrPack=`${cachePrefix}ocr-pack-v1`;
 const ocrFiles=new Set(["ocr-worker.min.js","ocr-core.wasm.js","ara.traineddata.gz","eng.traineddata.gz"].map(resolve));
