@@ -1,0 +1,12 @@
+{
+  "schema":"infrapilot-hub-2d",
+  "version":2,
+  "name":"عينة ملاحظات عناصر الرسم",
+  "units":"m",
+  "layers":[{"id":"base","name":"مسار العمل","color":"#62b8ff","visible":true}],
+  "entities":[
+    {"type":"line","a":{"x":-6,"y":-2},"b":{"x":5,"y":-2},"id":"axis","layer":"base"},
+    {"type":"polyline","vertices":[{"x":-6,"y":0},{"x":-4,"y":4},{"x":2,"y":4},{"x":2,"y":0}],"closed":true,"id":"border","layer":"base"}
+  ],
+  "notes":[{"entityId":"border","text":"راجع حد الرصيف عند النقطة B2.\nالمسافة من المحور 1.50 م."}]
+}
