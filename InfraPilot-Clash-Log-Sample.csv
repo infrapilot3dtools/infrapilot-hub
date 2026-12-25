@@ -1,0 +1,10 @@
+﻿ClashID,Test,ModelARevision,ModelBRevision,Location,Owner,Status,Evidence
+DEMO-001,"شبكات, إنشائي",A.01,B.01,Zone A,فريق المياه,Open,C:\Private\evidence.jpg
+DEMO-002,"شبكات, إنشائي",A.01,B.01,Zone B,فريق المياه,Open,https://invalid.example/private
+DEMO-003,"شبكات, إنشائي",,,"Level ""A""
+Level B",فريق الإنشاء,Review,do not follow
+DEMO-001,طرق ومرافق,R2,M1,Long private path,,Open,PROTECTED-LOCATION
+DEMO-004,طرق ومرافق,,,,,,n/a
+DEMO-005,طرق ومرافق,,,,  ,  ,
+DEMO-006,Café,,,,Café,open,
+DEMO-007,Café,,,,Café,Review ,
