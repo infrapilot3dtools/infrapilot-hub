@@ -1,0 +1,47 @@
+{
+  "schema": "infrapilot-hub-rfi",
+  "version": 1,
+  "name": "تنسيق ممر الموقع",
+  "requests": [
+    {
+      "id": "RFI-01",
+      "subject": "منسوب المدخل",
+      "question": "هل يظل منسوب المدخل حسب اللوحة الحالية؟",
+      "logged": "2026-12-18",
+      "status": "open",
+      "reference": "C-101",
+      "due": "2026-12-20",
+      "response": ""
+    },
+    {
+      "id": "RFI-02",
+      "subject": "موقع نقطة التصريف",
+      "question": "راجع نقطة التصريف عند تقاطع الممر.",
+      "logged": "2026-12-18",
+      "status": "review",
+      "reference": "C-102",
+      "due": "2030-12-31",
+      "response": ""
+    },
+    {
+      "id": "RFI-03",
+      "subject": "تفصيلة وصلة الرصف",
+      "question": "أي تفصيلة نستخدم عند نهاية الممر؟",
+      "logged": "2026-12-18",
+      "status": "answered",
+      "reference": "C-103",
+      "due": "2026-12-20",
+      "response": "المرجع الداخلي: راجع التفصيلة رقم 3."
+    },
+    {
+      "id": "RFI-04",
+      "subject": "عرض الممر",
+      "question": "مراجعة عرض الممر المعروض في المسقط.",
+      "logged": "2026-12-18",
+      "status": "closed",
+      "reference": "",
+      "due": "",
+      "response": "تمت المتابعة الداخلية."
+    }
+  ]
+}
