@@ -1,9 +1,9 @@
 'use strict';
 const here=new URL(self.registration.scope);
 const cachePrefix=`infrapilot-hub:${here.pathname}:`;
-const name=`${cachePrefix}003af443efb50c`;
+const name=`${cachePrefix}685b7ef4e96b39`;
 const resolve=p=>new URL(p,here).href;
-const files=['./','index.html','app.js','icon-192.png','icon-512.png','manifest.webmanifest'].map(resolve);
+const files=['./','index.html','app.js','viewer.js','icon-192.png','icon-512.png','manifest.webmanifest'].map(resolve);
 const allow=new Set(files);
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(name);try{await c.addAll(files.map(url=>new Request(url,{cache:'reload'})));}catch(err){await caches.delete(name);throw err;}})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{await Promise.all((await caches.keys()).filter(k=>k.startsWith(cachePrefix)&&k!==name).map(k=>caches.delete(k)));await self.clients.claim();})()));
