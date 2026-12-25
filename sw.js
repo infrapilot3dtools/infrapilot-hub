@@ -1,7 +1,7 @@
 'use strict';
 const here=new URL(self.registration.scope);
 const cachePrefix=`infrapilot-hub:${here.pathname}:`;
-const name=`${cachePrefix}2c446d2aa25694`;
+const name=`${cachePrefix}48efa90c1ba1b6`;
 const resolve=p=>new URL(p,here).href;
 const files=['./','index.html','app.js','viewer.js','ocr.js','icon-192.png','icon-512.png','manifest.webmanifest'].map(resolve);
 const allow=new Set(files);
