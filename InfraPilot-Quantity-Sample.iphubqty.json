@@ -1,0 +1,31 @@
+{
+  "schema": "infrapilot-hub-quantity",
+  "version": 1,
+  "name": "حصر ممر الموقع",
+  "items": [
+    {
+      "id": "M-01",
+      "description": "خرسانة عادية للممر",
+      "unit": "m3",
+      "quantity": "4.125"
+    },
+    {
+      "id": "M-02",
+      "description": "خرسانة منطقة المدخل",
+      "unit": "m3",
+      "quantity": "1.875"
+    },
+    {
+      "id": "A-01",
+      "description": "تبليط الممر",
+      "unit": "m2",
+      "quantity": "18.75"
+    },
+    {
+      "id": "N-01",
+      "description": "غطاء تفتيش احتياطي",
+      "unit": "ea",
+      "quantity": "0"
+    }
+  ]
+}
