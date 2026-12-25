@@ -1,9 +1,9 @@
 'use strict';
 const here=new URL(self.registration.scope);
 const cachePrefix=`infrapilot-hub:${here.pathname}:`;
-const name=`${cachePrefix}01e32e4034fb99`;
+const name=`${cachePrefix}fdde1f6d2ccc12`;
 const resolve=p=>new URL(p,here).href;
-const files=['./','index.html','app.js','viewer.js','ocr.js','batch.js','batch-worker.js','quantity.js','rfi.js','layer-review.js','icon-192.png','icon-512.png','manifest.webmanifest'].map(resolve);
+const files=['./','index.html','app.js','viewer.js','ocr.js','batch.js','batch-worker.js','quantity.js','rfi.js','layer-review.js','ref-compare.js','InfraPilot-References-Current.csv','InfraPilot-References-Baseline.csv','icon-192.png','icon-512.png','manifest.webmanifest'].map(resolve);
 const allow=new Set(files);
 const ocrPack=`${cachePrefix}ocr-pack-v1`;
 const ocrFiles=new Set(["ocr-worker.min.js","ocr-core.wasm.js","ara.traineddata.gz","eng.traineddata.gz"].map(resolve));

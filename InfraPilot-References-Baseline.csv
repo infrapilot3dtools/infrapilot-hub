@@ -1,0 +1,11 @@
+﻿Object,Type,SourceDrawing,CRS,Revision,Consumer,Status
+SURF-01,Surface,"ممر, موقع.dwg",ignored,P02,SITE,Closed
+AXIS-02,Alignment,Road-Old.dwg,,B,SITE,
+GRADE-03,Profile,Profile.dwg,,R1,SITE,
+PIPE-04,Network,شبكة قديمة.dwg,,1,UTIL,
+ONLY-BASELINE,Alignment,Baseline.dwg,,A,SITE,
+Café,Surface,Composed.dwg,,01,FAN,
+beam,Surface,B.dwg,,A,SITE,
+White,Surface,W.dwg,,A,SITE,
+MULTI,Surface,"Old
+""A"", zone.dwg",,A,SITE,Reviewed
