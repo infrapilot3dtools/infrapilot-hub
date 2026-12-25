@@ -1,0 +1,5 @@
+﻿"Drawing","Check","Expected","Actual","Status","Owner","Notes"
+"DEMO-001","Units","Confirm reference length","","Open","",""
+"DEMO-001","External references","No unresolved paths","","Open","",""
+"DEMO-001","Layers","Match project preset","","Open","",""
+"DEMO-001","Plot","Review scale and lineweights","","Open","",""

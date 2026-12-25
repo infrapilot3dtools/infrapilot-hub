@@ -1,9 +1,9 @@
 'use strict';
 const here=new URL(self.registration.scope);
 const cachePrefix=`infrapilot-hub:${here.pathname}:`;
-const name=`${cachePrefix}dd9c59b43708d7`;
+const name=`${cachePrefix}9e9aa2f4f09a83`;
 const resolve=p=>new URL(p,here).href;
-const files=['./','index.html','app.js','viewer.js','InfraPilot-STL-Box-Sample.stl','InfraPilot-Local-XY-Sample.csv','ocr.js','batch.js','batch-worker.js','quantity.js','rfi.js','layer-review.js','ref-compare.js','clash-summary.js','bim-names.js','InfraPilot-BIM-Names-Sample.csv','InfraPilot-Clash-Log-Sample.csv','InfraPilot-References-Current.csv','InfraPilot-References-Baseline.csv','icon-192.png','icon-512.png','manifest.webmanifest'].map(resolve);
+const files=[...new Set(['./','index.html','app.js','viewer.js','InfraPilot-STL-Box-Sample.stl','InfraPilot-Local-XY-Sample.csv','ocr.js','batch.js','batch-worker.js','quantity.js','rfi.js','layer-review.js','ref-compare.js','clash-summary.js','bim-names.js','InfraPilot-BIM-Names-Sample.csv','InfraPilot-Clash-Log-Sample.csv','InfraPilot-References-Current.csv','InfraPilot-References-Baseline.csv','icon-192.png','icon-512.png','manifest.webmanifest',...["InfraPilot-AutoCAD-Drawing-QA.csv","InfraPilot-Civil3D-Reference-Register.csv","InfraPilot-Navisworks-Clash-Log.csv","InfraPilot-Revit-Model-Handover.csv","InfraPilot-Local-XY-Sample.csv","InfraPilot-STL-Box-Sample.stl","InfraPilot-BIM-Names-Sample.csv","InfraPilot-Clash-Log-Sample.csv","InfraPilot-References-Current.csv","InfraPilot-References-Baseline.csv"]])].map(resolve);
 const allow=new Set(files);
 const ocrPack=`${cachePrefix}ocr-pack-v1`;
 const ocrFiles=new Set(["ocr-worker.min.js","ocr-core.wasm.js","ara.traineddata.gz","eng.traineddata.gz"].map(resolve));
