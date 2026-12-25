@@ -22,12 +22,46 @@ footer{margin-inline:clamp(16px,3vw,38px);border-top:1px solid var(--line);paddi
 @media(max-width:490px){.editor .toolbar .btn{font-size:11px;padding-inline:7px}.editor .side-tools{grid-template-columns:minmax(0,1fr)}.editor .drawing{height:clamp(245px,42vh,390px)}.editor .title-wrap{min-width:100%}.editor .viewport-foot{padding:5px}.editor .viewport-foot .btn{font-size:11px;min-height:44px;padding-inline:6px}.editor .coordinates{font-size:10px}}
 .editor #dxf-dialog{width:min(620px,calc(100vw - 24px));max-height:min(80dvh,720px)}.editor .dxf-copy .notice,.editor .dxf-copy p{margin-bottom:8px}.editor .dxf-copy details{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:8px;margin:8px 0;padding:4px}.editor .dxf-copy details p{font-size:12px;padding:0 8px}.editor .dxf-copy ul{padding-inline-start:22px;font-size:12px;color:var(--muted)}.editor .dxf-counts{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}.editor .dxf-counts span{border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:4px 7px;font-size:12px;color:var(--muted)}.editor .dxf-counts b{color:var(--text)}.editor .dxf-table{overflow:auto}.editor .dxf-table table{width:100%;border-collapse:collapse;font-size:11px;text-align:center;white-space:nowrap}.editor .dxf-table th,.editor .dxf-table td{padding:4px 3px;border-bottom:1px solid var(--line)}.editor .dxf-table th:first-child{text-align:start}.editor .dxf-actions{margin-top:11px;align-items:center}.editor .dxf-actions form{margin:0}.editor .dxf-unit{margin:8px 0}.editor .dxf-actions button:disabled{opacity:.55;cursor:not-allowed}.editor .dxf-meta{font-size:12px;color:var(--muted);overflow-wrap:anywhere}
 .editor #dxf-dialog[open]{display:flex;flex-direction:column;overflow:hidden}.editor #dxf-dialog .modal-head{flex:none}.editor .dxf-copy{display:flex;flex-direction:column;min-height:0}.editor .dxf-content{overflow:auto;min-height:0;overscroll-behavior:contain;scrollbar-width:thin}.editor .dxf-actions{flex:none;margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
+
+.civil-panel,.civil-result{width:100%;max-width:880px;min-width:0}
+.civil-panel label{display:grid;gap:5px;font-size:13px;color:var(--muted);min-width:0}
+.civil-panel input,.civil-panel select{width:100%;min-height:45px;border-radius:9px;border:1px solid var(--line);background:var(--bg);padding:6px 9px;color:var(--text)}
+.civil-panel input[aria-invalid=true],.civil-panel select[aria-invalid=true]{border-color:var(--warn)}
+.civil-panel form>label{max-width:min(100%,330px);margin-bottom:12px}
+.civil-error:not(:empty){color:var(--warn);border-inline-start:2px solid var(--warn);padding-inline-start:9px}
+.civil-grid{gap:11px 15px}
+.civil-row{min-inline-size:0;margin:10px 0 15px;padding:10px 13px 13px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.civil-row legend{font-weight:800;font-size:13px;color:var(--accent);padding:0 6px}
+.civil-row .civil-remove{margin-top:10px}.civil-panel button:disabled{cursor:not-allowed;opacity:.45}
+.civil-panel .civil-intro{font-size:13px}.civil-limit{color:var(--muted);max-width:73ch;margin-block:12px}
+.civil-result:focus-visible,.civil-table-wrap:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.civil-result .civil-formula{max-width:100%;overflow-wrap:anywhere;display:block;text-align:left;font-size:13px;color:var(--accent);border:1px solid var(--line);border-radius:8px;background:var(--paper);padding:9px 10px;margin-top:12px}
+.civil-metrics{margin-bottom:8px}.civil-metrics .value b{font-size:12px}.civil-metrics .value code{font-variant-numeric:tabular-nums;font-size:clamp(13px,2.4vw,21px)}
+.civil-table-wrap{overflow-x:auto;max-width:100%;margin-top:12px;border:1px solid var(--line);border-radius:8px}
+.civil-table{width:100%;font-size:12px;border-collapse:collapse;min-width:435px;background:var(--paper)}
+.civil-table th,.civil-table td{padding:8px;text-align:start;border-block-end:1px solid var(--line);overflow-wrap:anywhere;min-width:48px}
+.civil-table th[scope=col]{background:var(--card2);white-space:nowrap}
+.civil-table th[scope=row]{min-width:92px;max-width:190px}.civil-table tr:last-child>*{border-block-end:0}
+.civil-actions{align-items:stretch}
+@media(max-width:370px){.civil-actions{gap:5px}.civil-actions .btn{font-size:11px;padding-inline:7px}.civil-row{padding-inline:9px}.civil-grid{gap:9px}.civil-panel label{font-size:12px}}
+.civil-small-label{display:none}
+@media(max-width:520px){
+ .civil-table-wrap{overflow:visible;border:0}
+ .civil-table{display:block;min-width:0;border:0;background:none}
+ .civil-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+ .civil-table tbody{display:grid;gap:8px}
+ .civil-table tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 9px;padding:8px;border:1px solid var(--line);border-radius:9px;background:var(--paper)}
+ .civil-table th[scope=row]{max-width:none;min-width:0;grid-column:1/-1;padding:2px 0 4px;font-size:12px;color:var(--accent);border-block-end:1px solid var(--line)}
+ .civil-table td{display:grid;min-width:0;gap:2px;border:0;padding:2px 0}
+ .civil-table td bdi{justify-self:start}
+ .civil-small-label{display:block;color:var(--muted);font-size:11px}
+}
 </style></head>
 <body><a class="skip" href="#main-content">انتقل للمحتوى</a><div class="layout">
 <aside class="side" id="drawer" aria-label="القائمة الرئيسية"><a class="brand" href="#/" aria-label="InfraPilot Hub، الرئيسية"><img src="./icon-192.png" alt="" width="46" height="46"><span dir="ltr"><b>InfraPilot<span class="brand-accent"> Hub</span></b><small>INFRAPILOT 3D TOOLS</small></span></a><nav id="side-nav"></nav><div class="side-foot"><span class="status-dot"></span><span id="side-status">جاري التحقق من الاتصال</span></div></aside>
 <button class="shade" type="button" aria-label="إغلاق القائمة" tabindex="-1" hidden></button>
 <div class="canvas"><header class="bar"><div class="bar-title"><button class="icon-btn mobile" id="menu-btn" type="button" aria-controls="drawer" aria-expanded="false" aria-label="افتح القائمة"></button><span id="crumb">الرئيسية</span></div><div class="bar-actions"><button class="icon-btn" id="theme-btn" type="button" aria-label="تبديل المظهر" title="تبديل المظهر"></button><button class="btn install" type="button" id="install-btn"></button></div></header>
 <main id="main-content" tabindex="-1"><p class="notice" id="offline-banner" role="status" hidden>أنت بدون إنترنت. الأدوات الداخلية متاحة، والروابط الخارجية تحتاج اتصال.</p><div id="view"></div><noscript>شغّل JavaScript في المتصفح علشان تفتح أدوات InfraPilot Hub.</noscript></main>
-<footer><span dir="ltr">InfraPilot Hub · 0.3.0</span><a href="#/settings">الخصوصية والإعدادات</a></footer></div></div>
+<footer><span dir="ltr">InfraPilot Hub · 0.4.0</span><a href="#/settings">الخصوصية والإعدادات</a></footer></div></div>
 <dialog id="modal" aria-labelledby="modal-title"><div class="modal-head"><h2 id="modal-title"></h2><form method="dialog"><button class="icon-btn" id="modal-close" aria-label="إغلاق"></button></form></div><div id="modal-copy"></div></dialog>
 <div id="toast" role="status" aria-live="polite"></div><script type="module" src="./app.js"></script></body></html>
